@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Traffic Rules Quiz Game 🛑</title>
+
+<link rel="icon" type="image/png" href="images/traffic-icon.png">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<!-- HOME POPUP -->
+<div class="home-popup" id="homePopup">
+    <div class="popup-box">
+        <h2>🚦 Welcome to Traffic Quiz! 🚦</h2>
+        <p>Test your road safety knowledge 🎉</p>
+        <button class="btn btn-dark start-btn" onclick="closePopup()">
+            Start Playing 🚀
+        </button>
+
+    </div>
+</div>
+
+<div class="quiz-box container">
+
+<h1 class="mb-4">🚦Traffic Rules Quiz🚦</h1>
+
+<!-- LEVEL SELECTION -->
+<div id="level-selection" class="text-center">
+    <h2>Select Difficulty Level</h2>
+    <div class="level-container mt-4">
+        <button class="level-btn" onclick="startLevel('easy')">Easy</button>
+        <button class="level-btn" onclick="startLevel('medium')">Medium</button>
+        <button class="level-btn" onclick="startLevel('hard')">Hard</button>
+    </div>
+</div>
+
+<!-- QUIZ AREA -->
+<div id="quiz-area" style="display:none;">
+
+    <div class="status" id="status"></div>
+
+    <div class="quiz-content row align-items-center">
+        <div class="col-md-4 text-center">
+            <img id="question-img" class="question-img img-fluid">
+        </div>
+
+        <div class="col-md-8">
+            <div id="question" class="question-text"></div>
+            <div id="answers"></div>
+        </div>
+    </div>
+
+    <div class="feedback text-center" id="feedback"></div>
+
+    <div class="buttons-center">
+        <button id="next-btn" class="pop-btn" onclick="nextQuestion()" disabled>Next ➡️</button>
+        <button id="check-btn" class="pop-btn" onclick="checkAnswer()">Check Answer ✅</button>
+        <button id="submit-btn" class="pop-btn" onclick="submitQuiz()">Submit ✅</button>
+        <button id="next-level-btn" class="pop-btn" onclick="nextLevel()">Next Level 🚀</button>
+        <button id="restart-btn" class="pop-btn" onclick="restartQuiz()">Restart 🔄</button>
+        <button id="home-btn" class="pop-btn" onclick="goHome()">Home 🏠</button>
+        <button id="fullscreen"class="pop-btn fullscreen" onclick="toggleFull()">⛶ Fullscreen</button>
+    </div>
+
+    <div class="result" id="result"></div>
+
+</div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JS -->
+<script src="script.js"></script>
+</body>
+</html>
